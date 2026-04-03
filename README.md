@@ -19,27 +19,31 @@ A simple and powerful security toolkit for reconnaissance, scanning, and vulnera
 ## 🛠️ Installation
 
 ```bash
-git clone https://github.com/username/spw-toolkit.git
+git clone https://github.com/Shandyka-PW/spw-security-pentesting-toolkit.git
 cd spw-toolkit
 bash install.sh
+```
 
 ## ▶️ Usage
 
 ```bash
 chmod +x spw.sh
 ./spw.sh
+```
 
-If needed (root access):
+## If needed (root access):
+
+```bash
 sudo ./spw.sh
 ```
 
 ---
 
 ## 📁 Project Structure
-spw-toolkit/
- ├── spw.sh
- ├── install.sh
- └── modules/
+  spw-toolkit/
+   ├── spw.sh
+   ├── install.sh
+   └── modules/
      ├── recon.sh
      ├── scan.sh
      ├── vuln.sh
@@ -60,12 +64,12 @@ Creative Developer & Digital Builder
 
 If you like this project:
 
-⭐ Star this repository
-🍴 Fork it
-📢 Share it
+- ⭐ Star this repository
+- 🍴 Fork it
+- 📢 Share it
 
 ## 🔥 Future Plans
-GUI Version (Web / Desktop)
-Auto Vulnerability Report (PDF)
-Scoring System
-PRO Version 🚀
+- GUI Version (Web / Desktop)
+- Auto Vulnerability Report (PDF)
+- Scoring System
+- PRO Version 🚀
