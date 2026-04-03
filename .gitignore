@@ -1,0 +1,11 @@
+# Logs
+modules/logs/*
+!modules/logs/README.md
+
+# Temporary files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db

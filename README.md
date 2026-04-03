@@ -1,2 +1,71 @@
-# spw-toolkit
+# 🔥 SPW Toolkit
+
 A simple and powerful security toolkit for reconnaissance, scanning, and vulnerability testing.
+
+> Built with ❤️ by Shandyka PW
+
+---
+
+## 🚀 Features
+
+- 🔍 Recon (Information Gathering)
+- 📡 Scanning Tools
+- 💉 SQL Injection Testing
+- 🛡️ Vulnerability Detection
+- 📂 Modular Structure (easy to expand)
+
+---
+
+## 🛠️ Installation
+
+```bash
+git clone https://github.com/username/spw-toolkit.git
+cd spw-toolkit
+bash install.sh
+
+## ▶️ Usage
+
+```bash
+chmod +x spw.sh
+./spw.sh
+
+If needed (root access):
+sudo ./spw.sh
+```
+
+---
+
+## 📁 Project Structure
+spw-toolkit/
+ ├── spw.sh
+ ├── install.sh
+ └── modules/
+     ├── recon.sh
+     ├── scan.sh
+     ├── vuln.sh
+     ├── sql.sh
+     └── logs/
+
+## ⚠️ Disclaimer
+
+This tool is created for educational and ethical testing purposes only.
+Do not use it on systems without permission.
+
+## 📌 Author
+
+Shandyka PW
+Creative Developer & Digital Builder
+
+## ⭐ Support
+
+If you like this project:
+
+⭐ Star this repository
+🍴 Fork it
+📢 Share it
+
+## 🔥 Future Plans
+GUI Version (Web / Desktop)
+Auto Vulnerability Report (PDF)
+Scoring System
+PRO Version 🚀
