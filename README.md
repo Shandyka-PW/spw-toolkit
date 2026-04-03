@@ -37,6 +37,12 @@ chmod +x spw.sh
 sudo ./spw.sh
 ```
 
+## 📸 Preview
+
+<p align="center">
+  <img src="assets/preview.png" width="100%"/>
+</p>
+
 ---
 
 ## 📁 Project Structure
